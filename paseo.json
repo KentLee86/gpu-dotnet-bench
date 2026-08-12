@@ -1,0 +1,28 @@
+{
+  "scripts": {
+    "restore": {
+      "command": "dotnet restore src/GpuDotnetBench/GpuDotnetBench.csproj --configfile NuGet.Config"
+    },
+    "build": {
+      "command": "dotnet build src/GpuDotnetBench/GpuDotnetBench.csproj -c Release --no-restore"
+    },
+    "restore-cetz-vs-skia": {
+      "command": "dotnet restore src/CetzVsSkia/CetzVsSkia.csproj --configfile NuGet.Config"
+    },
+    "build-cetz-vs-skia": {
+      "command": "dotnet build src/CetzVsSkia/CetzVsSkia.csproj -c Release --no-restore"
+    },
+    "bench-simple": {
+      "command": "dotnet run --project src/GpuDotnetBench/GpuDotnetBench.csproj -c Release --no-build"
+    },
+    "bench-complex": {
+      "command": "dotnet run --project src/GpuDotnetBench/GpuDotnetBench.csproj -c Release --no-build -- --complex"
+    },
+    "bench-extreme": {
+      "command": "dotnet run --project src/GpuDotnetBench/GpuDotnetBench.csproj -c Release --no-build -- --extreme"
+    },
+    "bench-cetz-vs-skia": {
+      "command": "dotnet run --project src/CetzVsSkia/CetzVsSkia.csproj -c Release --no-build"
+    }
+  }
+}
